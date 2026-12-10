@@ -19,6 +19,9 @@
 
 Grammar coverage includes finalized Java 21 pattern syntax, including record patterns and pattern matching for `switch` (preview syntax excluded).
 
+The 1.1.2 build depends on `gradle-antlr-plugin` 1.1.2. Its build checks
+`mavenLocal()` before remote repositories; local artifacts can override published versions.
+
 ## Position in XIR spine
 
 - **Problem solved**: convert Java code into consistent structural AST artifacts.
